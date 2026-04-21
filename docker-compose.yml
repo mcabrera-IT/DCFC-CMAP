@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: dcfc_cmap_frontend
+    ports:
+      # Maps port 8080 on the host to port 80 inside the container
+      - "8080:80"
+    restart: unless-stopped
